@@ -1,0 +1,5 @@
+Method,Model,Achieved Sparsity (%),Accuracy (%),Loss,Total Time (s)
+IMP,BiLSTM,0.5904,89.5,0.3175,8142.36
+IMP,DenseNet-121,0.5904,82.69,0.5173,1314.99
+IMP,ResNet-18,0.4095,88.35,0.366,1760.56
+IMP,TextCNN,0.4345,89.12,0.3815,1132.97

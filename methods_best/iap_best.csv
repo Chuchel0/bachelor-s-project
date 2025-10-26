@@ -1,0 +1,5 @@
+Method,Model,Achieved Sparsity (%),Accuracy (%),Loss,Total Time (s)
+IAP,BiLSTM,0.2724,89.96,0.274,4685.55
+IAP,DenseNet-121,0.0796,81.3,0.5666,1112.14
+IAP,ResNet-18,0.0455,88.93,0.3563,2167.33
+IAP,TextCNN,0.4559,87.33,0.3123,995.51

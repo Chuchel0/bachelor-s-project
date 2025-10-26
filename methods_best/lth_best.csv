@@ -1,0 +1,5 @@
+Method,Model,Achieved Sparsity (%),Accuracy (%),Loss,Total Time (s)
+LTH,BiLSTM,0.478,91.02,0.366,27007.62
+LTH,DenseNet-121,0.478,84.57,0.4816,2540.42
+LTH,ResNet-18,0.51,89.91,0.3482,4146.98
+LTH,TextCNN,0.3896,88.44,0.3356,2063.0
